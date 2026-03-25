@@ -1,0 +1,20 @@
+[
+    {
+        "Test_Case_Name": "Verify that lead creation process",
+        "username": "@gmail.com",
+        "password": "Hello@123",
+        "appName": "Leads",
+        "lastName": "automation lead",
+        "companyName": "Sri's"
+    },
+
+    
+    {
+        "Test_Case_Name": "Verify that lead creation process for testing",
+        "username": "@gmail.com",
+        "password": "Hello@1234",
+        "appName": "Leads",
+        "lastName": "automation",
+        "companyName": "sri"
+    }
+]
