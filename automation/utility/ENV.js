@@ -1,0 +1,1 @@
+exports.setting_config = {environment : "QA"}

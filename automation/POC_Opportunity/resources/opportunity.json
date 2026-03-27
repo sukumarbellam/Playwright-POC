@@ -1,0 +1,11 @@
+[
+    {
+        "Test_Case_Name": "Verify that opportunity creation is working",
+        "username": "@gmail.com.devai",
+        "password": "Einstein123@",
+        "appName": "Opportunities",
+        "Opportunity_Type": "Prospecting",
+        "close_date": "15/07/2025",
+        "oppotunityName": "automation Opportuntiy Name"
+    }
+]
